@@ -47,15 +47,19 @@ def style_base_layout():
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
                 
-        #  /* Hide Top Bar of streamlit */
-                
-            #MainMenu, footer, header {
-                visibility: hidden;
-            }
-                
-            .block-container {
-                padding-top:1.5rem !important;    
-            }
+        /* Hide Top Bar of streamlit */
+        header[data-testid="stHeader"],
+        [data-testid="stToolbar"],
+        [data-testid="stDecoration"],
+        .stAppDeployButton,
+        #MainMenu,
+        footer {
+            display: none !important;
+        }
+
+        .block-container {
+            padding-top: 1.5rem !important;
+        }
 
             h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
